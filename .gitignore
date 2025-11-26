@@ -1,4 +1,4 @@
-./data
+/data/
 *.png
-__pycache__
+__pycache__/
 *.csv
